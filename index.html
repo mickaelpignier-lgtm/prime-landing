@@ -1,0 +1,265 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>PRIME — Emploi & carrières en assurance</title>
+  <meta name="description" content="Trouve ton prochain poste en assurance, plus vite. PRIME centralise les opportunités (Vie, IARD, Santé, Courtage, Insurtech) en France." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500,650,750&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Cette version d'index.html utilise style.css + waitlist.js -->
+  <link rel="stylesheet" href="./style.css" />
+  <style>
+    /* petits styles spécifiques à la page d'accueil */
+    .heroHome h1{ font-size: clamp(34px, 5vw, 54px); }
+    .sectionLead{ margin:0; color: var(--muted); line-height:1.6; }
+    .jobs{
+      margin-top:14px;
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:10px;
+    }
+    .job{
+      display:flex; align-items:flex-start; gap:10px;
+      border:1px solid var(--line);
+      background:rgba(255,255,255,.78);
+      border-radius:16px;
+      padding:12px 12px;
+      box-shadow:0 1px 0 rgba(17,24,39,.03);
+      text-decoration:none;
+      transition: transform .08s ease, filter .1s ease;
+    }
+    .job:hover{ filter: brightness(.99); transform: translateY(-1px); }
+    .job .emoji{ font-size:18px; margin-top:1px; }
+    .job .title{ font-weight:650; font-size:14px; margin:0; color: var(--ink); }
+    .job .meta{ margin:2px 0 0; color: var(--muted); font-size:13px; line-height:1.4; }
+
+    .pill{
+      display:inline-flex; align-items:center; gap:8px;
+      border:1px solid var(--line);
+      background:rgba(59,130,246,.08);
+      padding:8px 12px;
+      border-radius:999px;
+      font-size:13px;
+      color:rgba(17,24,39,.85);
+      font-weight:600;
+    }
+
+    @media (max-width: 820px){
+      .jobs{ grid-template-columns:1fr; }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <div class="logo"><span>🧾</span></div>
+        <div>
+          <div style="font-size:14px; letter-spacing:.10em;">PRIME</div>
+          <div style="font-size:12px; color:var(--muted); margin-top:2px;">Emploi & carrières en assurance</div>
+        </div>
+      </div>
+      <nav>
+        <a href="#candidats">👤 Candidats</a>
+        <a href="#recruteurs">🏢 Recruteurs</a>
+        <a href="#exemples">🔎 Exemples</a>
+        <a href="#faq">❓ FAQ</a>
+      </nav>
+    </header>
+
+    <main class="hero heroHome">
+      <div class="kicker">
+        <span>🇫🇷</span>
+        <b>Assurance · France</b>
+        <span>•</span>
+        <span>Liste d’attente</span>
+        <span>✨</span>
+      </div>
+
+      <h1>Trouve ton prochain poste en assurance, plus vite.</h1>
+      <p class="sub">
+        Vie, IARD, santé, prévoyance, courtage, insurtech — PRIME centralise les opportunités du secteur et te fait gagner du temps.
+      </p>
+
+      <div class="tags">
+        <span class="tag">🧠 Actuariat</span>
+        <span class="tag">🧾 Souscription</span>
+        <span class="tag">🧯 Sinistres</span>
+        <span class="tag">🛡️ Conformité</span>
+        <span class="tag">🤝 Distribution</span>
+        <span class="tag">📊 Data</span>
+      </div>
+
+      <div class="ctaRow">
+        <form id="waitlistForm" class="input" autocomplete="on">
+          <input id="email" type="email" placeholder="Ton email (accès prioritaire au lancement)" required />
+        </form>
+        <button id="joinBtn" type="submit" form="waitlistForm">Rejoindre PRIME 🎯</button>
+      </div>
+
+      <div class="note">
+        <span class="mini">✅ Gratuit pour les candidats</span>
+        <span class="mini">🔔 1 veille / semaine max</span>
+        <span class="mini">🔒 Pas de spam</span>
+      </div>
+
+      <div id="okMsg" class="ok">✅ Merci — tu es sur la liste. (Démo locale : stockage navigateur)</div>
+      <div id="errMsg" class="err">❌ Email invalide. Réessaie.</div>
+
+      <div class="grid">
+        <div class="card" style="padding:16px;">
+          <h3 style="margin:0 0 6px; font-size:15px;">🎯 Spécialisation assurance</h3>
+          <p style="margin:0;">Pensé pour les métiers assurance : technicité, réglementaire, spécialités, mobilité intra-secteur.</p>
+        </div>
+        <div class="card" style="padding:16px;">
+          <h3 style="margin:0 0 6px; font-size:15px;">⏱️ Moins de recherche, plus d’opportunités</h3>
+          <p style="margin:0;">Une seule porte d’entrée, des catégories claires, et une veille simple (sans bruit).</p>
+        </div>
+      </div>
+    </main>
+
+    <section id="candidats" class="card" style="margin-top:16px;">
+      <h2>👤 Pour les professionnels</h2>
+      <p class="sectionLead">Recevoir une veille pertinente, repérer les opportunités sectorielles, gagner du temps.</p>
+
+      <div class="grid">
+        <div class="card" style="padding:16px;">
+          <div class="pill">🧩 Exemples de métiers</div>
+          <ul>
+            <li>Chargé(e) de clientèle</li>
+            <li>Souscripteur(trice)</li>
+            <li>Gestionnaire sinistres</li>
+            <li>Actuaire</li>
+            <li>Responsable conformité</li>
+            <li>Data / Produit (insurtech)</li>
+          </ul>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <div class="pill">✨ Ce que PRIME apporte</div>
+          <ul>
+            <li>Offres centralisées (assureurs, mutuelles, courtiers, insurtech)</li>
+            <li>Catégories métiers claires</li>
+            <li>Alertes & veille (email)</li>
+            <li>Expérience simple, rapide, sans bruit</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="recruteurs" class="card" style="margin-top:16px;">
+      <h2>🏢 Pour les recruteurs</h2>
+      <p class="sectionLead">Une audience 100% assurance. Une visibilité ciblée. Un canal spécialisé.</p>
+
+      <div class="grid">
+        <div class="card" style="padding:16px;">
+          <div class="pill">🏛️ Acteurs concernés</div>
+          <ul>
+            <li>Assureurs</li>
+            <li>Mutuelles</li>
+            <li>Courtiers</li>
+            <li>Insurtech</li>
+            <li>Cabinets spécialisés</li>
+          </ul>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <div class="pill">🚀 Au lancement</div>
+          <ul>
+            <li>Publication d’offres (premium possible)</li>
+            <li>Pages entreprise</li>
+            <li>Mises en avant sponsorisées</li>
+            <li>Accès talent pool (phase 2)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="exemples" class="card" style="margin-top:16px;">
+      <h2>🔎 Exemples de postes suivis</h2>
+      <p class="sectionLead">
+        Des pages métiers simples (et utiles) — parfaites pour démarrer et pour le SEO.
+      </p>
+
+      <div class="jobs" aria-label="Pages métiers">
+        <a class="job" href="./metiers/souscripteur-iard.html">
+          <div class="emoji">🧾</div>
+          <div>
+            <p class="title">Souscripteur IARD</p>
+            <p class="meta">Missions · compétences · salaire indicatif</p>
+          </div>
+        </a>
+
+        <a class="job" href="./metiers/actuaire.html">
+          <div class="emoji">🧠</div>
+          <div>
+            <p class="title">Actuaire</p>
+            <p class="meta">Tarification · provisionnement · solvabilité</p>
+          </div>
+        </a>
+
+        <a class="job" href="./metiers/gestionnaire-sinistres.html">
+          <div class="emoji">🧯</div>
+          <div>
+            <p class="title">Gestionnaire sinistres</p>
+            <p class="meta">Auto · habitation · RC · pro</p>
+          </div>
+        </a>
+
+        <a class="job" href="./metiers/commercial-assurance.html">
+          <div class="emoji">🤝</div>
+          <div>
+            <p class="title">Commercial assurance</p>
+            <p class="meta">Particuliers · pro · entreprises · collectif</p>
+          </div>
+        </a>
+
+        <a class="job" href="./metiers/conformite-assurance.html">
+          <div class="emoji">🛡️</div>
+          <div>
+            <p class="title">Conformité assurance</p>
+            <p class="meta">DDA · LCB-FT · RGPD · contrôles</p>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="faq" class="card" style="margin-top:16px;">
+      <h2>❓ FAQ</h2>
+      <div class="grid">
+        <div class="card" style="padding:16px;">
+          <p style="margin:0 0 8px;"><b>PRIME est-il gratuit ?</b></p>
+          <p style="margin:0;color:var(--muted);line-height:1.6">Oui pour les candidats. Des options recruteurs pourront être proposées.</p>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <p style="margin:0 0 8px;"><b>Quand le lancement ?</b></p>
+          <p style="margin:0;color:var(--muted);line-height:1.6">Les inscrits seront informés en priorité dès l’ouverture.</p>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <p style="margin:0 0 8px;"><b>Que faites-vous des emails ?</b></p>
+          <p style="margin:0;color:var(--muted);line-height:1.6">Démo locale : stockage navigateur. En prod : outil email conforme RGPD.</p>
+        </div>
+
+        <div class="card" style="padding:16px;">
+          <p style="margin:0 0 8px;"><b>PRIME est-il anonyme ?</b></p>
+          <p style="margin:0;color:var(--muted);line-height:1.6">PRIME est une initiative indépendante. Identité publique non nécessaire pour l’usage.</p>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div>© <span id="year"></span> PRIME — Emploi assurance</div>
+      <div>🔗 contact · 📄 mentions · 🔒 confidentialité</div>
+    </footer>
+  </div>
+
+  <script src="./waitlist.js"></script>
+</body>
+</html>
